@@ -19,10 +19,7 @@
 ### Evolución de la calidad
 
 ![Activity de SonarCloud](https://github.com/user-attachments/assets/714e8d93-4212-4b7f-96bc-5ea7eaaa3ef5)
-<img width="1762" height="852" alt="Activity" src="https://github.com/user-attachments/assets/714e8d93-4212-4b7f-96bc-5ea7eaaa3ef5" />
-<img width="788" height="723" alt="Fusion-PR" src="https://github.com/user-attachments/assets/f37a3d4a-df3c-42c8-8401-6f9f260aaa48" />
-<img width="1762" height="833" alt="Incidencias-5" src="https://github.com/user-attachments/assets/13ee2448-0c6f-4c2a-b292-cb2787f358c7" />
-<img width="1776" height="777" alt="Sonar-0-Incidencias" src="https://github.com/user-attachments/assets/2d47c1bd-acbf-49f9-b47f-97f2448c6a7f" />
+
 
 
 Indicador | Resultado inicial
