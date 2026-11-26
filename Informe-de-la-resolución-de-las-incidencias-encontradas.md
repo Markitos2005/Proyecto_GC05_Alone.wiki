@@ -1,6 +1,30 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Práctica 4 — Análisis de calidad con SonarCloud</span></h1><p><strong><span>Alumno:</span></strong><span> Marcos Escribano Latorre</span><br><strong><span>Grupo:</span></strong><span> GC05</span><br><strong><span>Asignatura:</span></strong><span> Gestión de Proyectos Software</span><br><strong><span>Proyecto:</span></strong><span> Lost&amp;Found UEx</span><br><strong><span>Componente:</span></strong><span> C4 — Hallazgos: cliente</span></p><h2><span>1. Objetivo</span></h2><p><span>El objetivo de esta práctica es analizar y mejorar la calidad del código mediante SonarCloud, utilizando GitHub Actions para automatizar los análisis.</span></p><p><span>Se deben detectar y corregir al menos cinco incidencias y comprobar la evolución de la calidad del proyecto.</span></p><h2><span>2. Configuración</span></h2><p><span>Se ha utilizado un repositorio individual público, conectado con SonarCloud mediante GitHub Actions.</span></p><ul><li><p><strong><span>Repositorio GitHub:</span></strong><span> </span><a href="https://github.com/Markitos2005/Proyecto_GC05_Alone"><span>https://github.com/Markitos2005/Proyecto_GC05_Alone</span></a></p></li><li><p><strong><span>Proyecto SonarCloud:</span></strong><span> </span><a href="https://sonarcloud.io/project/overview?id=Markitos2005_Proyecto_GC05_Alone"><span>https://sonarcloud.io/project/overview?id=Markitos2005_Proyecto_GC05_Alone</span></a></p></li><li><p><strong><span>Workflow:</span></strong><span> </span><code><span>.github/workflows/sonar.yml</span></code></p></li><li><p><strong><span>Configuración:</span></strong><span> </span><code><span>sonar-project.properties</span></code></p></li></ul><p><span>El análisis se ha limitado a los archivos asignados del componente C4.</span></p><h2><span>3. Análisis inicial</span></h2><p><span>En el primer análisis del alcance definitivo, SonarCloud detectó </span><strong><span>5 incidencias de fiabilidad</span></strong><span> en el archivo </span><code><span>client/src/SearchFindingsPage.jsx</span></code><span>.</span></p><p><span>Todas pertenecían a la regla </span><code><span>javascript:S9383</span></code><span>, relacionada con la gestión de promesas asíncronas en JavaScript.</span></p>
+
+
+
+### Estado inicial: 5 incidencias
+
+![Estado inicial](https://github.com/user-attachments/assets/13ee2448-0c6f-4c2a-b292-cb2787f358c7)
+
+### Pull Requests fusionadas
+
+![Cinco PR fusionadas](https://github.com/user-attachments/assets/f37a3d4a-df3c-42c8-8401-6f9f260aaa48)
+
+### Estado final: 0 incidencias
+
+![Estado final](https://github.com/user-attachments/assets/2d47c1bd-acbf-49f9-b47f-97f2448c6a7f)
+
+### Evolución de la calidad
+
+![Activity de SonarCloud](https://github.com/user-attachments/assets/714e8d93-4212-4b7f-96bc-5ea7eaaa3ef5)
+<img width="1762" height="852" alt="Activity" src="https://github.com/user-attachments/assets/714e8d93-4212-4b7f-96bc-5ea7eaaa3ef5" />
+<img width="788" height="723" alt="Fusion-PR" src="https://github.com/user-attachments/assets/f37a3d4a-df3c-42c8-8401-6f9f260aaa48" />
+<img width="1762" height="833" alt="Incidencias-5" src="https://github.com/user-attachments/assets/13ee2448-0c6f-4c2a-b292-cb2787f358c7" />
+<img width="1776" height="777" alt="Sonar-0-Incidencias" src="https://github.com/user-attachments/assets/2d47c1bd-acbf-49f9-b47f-97f2448c6a7f" />
+
+
 Indicador | Resultado inicial
 -- | --
 Incidencias abiertas | 5
